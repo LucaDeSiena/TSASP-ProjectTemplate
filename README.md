@@ -1,6 +1,6 @@
 # Project title: one line that states the question
 
-**Author:** Your Name, MSc Physics of the Earth (PoE), University of Bologna
+**Author:** Your Name, MSc in Physics of the Earth's Interior, Ocean and Atmosphere (PoE), University of Bologna
 **Course:** Time Series Analysis and Signal Processing, 2026-27
 
 ## Question
