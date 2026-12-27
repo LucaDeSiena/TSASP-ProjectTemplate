@@ -1,0 +1,17 @@
+# Runs the tests and the analysis on every push. Keep the workflow of your language, delete the others.
+name: tests (Julia)
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      GKSwstype: "100"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: "1.11"
+      - uses: julia-actions/cache@v2
+      - run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
+      - run: julia --project=. tests/runtests.jl
+      - run: julia --project=. scripts/make_figures.jl
